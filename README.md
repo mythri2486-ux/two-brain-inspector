@@ -1,6 +1,6 @@
 ﻿# Two-Brain Inspector
 
-**Live demo:** PASTE-YOUR-ONRENDER-LINK-HERE
+**Live demo:** https://two-brain-inspector-frwpxvcrahjgpoipjq7f8e.streamlit.app/
 
 A factory defect-detection app that learns from **good parts only**. It never sees a defect during training, yet it can flag scratches, cracks, contamination and misplaced parts. Built with PyTorch and Streamlit, and tested on the public [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) dataset.
 
